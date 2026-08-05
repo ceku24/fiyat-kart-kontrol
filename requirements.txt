@@ -1,4 +1,6 @@
-streamlit
-pdfplumber
-pandas
-openpyxl
+streamlit==1.61.0
+starlette==0.47.3
+pandas==3.0.5
+pdfplumber==0.11.10
+openpyxl==3.1.5
+
